@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ai-coding",
+  "version": "0.2.0",
+  "description": "Review Git changes for bugs, regressions, and missing regression coverage."
+}
